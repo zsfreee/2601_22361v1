@@ -50,9 +50,19 @@ streamlit run app.py
 3. Нажмите **"Добавить в очередь"**, затем **"Запустить проверку очереди"**.
 4. Следите за результатами и статистикой использования памяти.
 
-## Авторы оригинального исследования
+## Оригинальное исследование
 
-Yupeng Cao, Chengyang He, Yangyang Yu, Ping Wang, K.P. Subbalakshmi (Stevens Institute of Technology).
+**Проект основан на научной статье:**
+> **MERMAID: Memory-Enhanced Retrieval and Reasoning with Multi-Agent Iterative Knowledge Grounding for Veracity Assessment**
+
+**Авторы:**
+*   Yupeng Cao
+*   Chengyang He
+*   Yangyang Yu
+*   Ping Wang
+*   K.P. Subbalakshmi
+
+**Организация:** Stevens Institute of Technology
 
 ---
 *Разработано в рамках Vibe Coding.*
