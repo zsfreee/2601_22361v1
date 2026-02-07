@@ -1,7 +1,6 @@
-import os
 import re
 import json
-from typing import List, Optional
+from typing import Optional
 from openai import OpenAI
 from ..models import StructuredClaim, KnowledgeTriplet
 

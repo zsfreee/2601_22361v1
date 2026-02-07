@@ -1,7 +1,7 @@
 from dataclasses import dataclass, field
 from datetime import datetime
 from enum import Enum
-from typing import List, Optional, Dict
+from typing import List, Optional
 
 class Verdict(Enum):
     SUPPORTED = "supported"
@@ -14,7 +14,7 @@ class KnowledgeTriplet:
     subject: str
     relation: str
     object: str
-    attributions: Optional[str] = None
+    attributions: Optional[str] = None  # vulture: ignore
 
 @dataclass
 class StructuredClaim:
@@ -47,7 +47,7 @@ class MemoryStats:
         return self.cache_hits / total if total > 0 else 0.0
     
     @property
-    def searches_saved(self) -> int:
+    def searches_saved(self) -> int:  # vulture: ignore
         return self.cache_hits
 
 @dataclass

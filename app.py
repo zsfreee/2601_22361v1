@@ -1,7 +1,4 @@
 import streamlit as st
-import pandas as pd
-import plotly.express as px
-from src.models import StructuredClaim, EvidenceItem
 from src.memory import EvidenceMemory
 from src.agents.decomposer import DecomposerAgent
 from src.agents.executor import ExecutorAgent

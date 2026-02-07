@@ -1,5 +1,4 @@
-import random
-from typing import List, Dict, Optional
+from typing import List, Optional
 from openai import OpenAI
 from ..models import (
     StructuredClaim, EvidenceItem, EvidenceMemory, 
