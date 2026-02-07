@@ -1,9 +1,10 @@
 from typing import List, Optional
 from openai import OpenAI
 from ..models import (
-    StructuredClaim, EvidenceItem, EvidenceMemory, 
+    StructuredClaim, EvidenceItem, 
     VerificationResult, Verdict, ReActStep
 )
+from ..memory import EvidenceMemory
 
 # Simulated Database from PRD
 SIMULATED_EVIDENCE_DB = {
